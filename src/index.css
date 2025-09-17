@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: #0a0a0a;
+  color: #ffffff;
+}
+
+.dark {
+  --bg: 225 10% 8%;
+  --surface: 225 10% 12%;
+  --border: 220 10% 20%;
+  --text-primary: 220 10% 95%;
+  --text-secondary: 220 10% 70%;
+}
